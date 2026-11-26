@@ -29,6 +29,69 @@ const SKILLS = [
 
 const PROJECTS = [
   {
+    name: 'FixMate',
+    kind: 'Full-Stack · Multi-Role Service Platform',
+    summary:
+      'A multi-role repair service platform connecting customers, technicians, and admins with Stripe payments, invoices, and responsive dashboards.',
+    stack: ['Next.js', 'Express.js', 'MongoDB', 'Stripe'],
+    color: '#38bdf8',
+    mark: 'FM',
+    image: '/fixmate.png',
+    repoUrl: 'https://github.com/nazifa-buildscodes/fixmate-client',
+    liveUrl: 'https://fixmate-client-delta.vercel.app/',
+    details:
+      'Built a role-based repair platform (Customer, Technician, Admin) featuring repair request workflows, Stripe checkout, PAID/UNPAID printable and downloadable invoices, and mobile-responsive dashboards.',
+    challenges: [
+      'Syncing frontend, backend API, authentication, and Stripe payment states across roles.',
+      'Preventing horizontal overflow and adapting dense dashboard tables into mobile card views.',
+      'Showing accurate PAID and UNPAID statuses across invoices and transaction histories.',
+    ],
+    improvements: [
+      'Add automated invoice PDF export alongside text download and print views.',
+      'Expand real-time notifications for job status updates and payment confirmations.',
+      'Fine-tune micro-interactions and mobile checkout testing flows.',
+    ],
+  },
+
+{
+  name: 'StudioSpace',
+  kind: 'Full-Stack · Studio Booking Platform',
+  summary:
+    'A full-stack creative studio discovery and booking platform that connects creators with hosts offering photography studios, podcast rooms, music studios, and other creative spaces.',
+  stack: [
+    'Next.js',
+    'React',
+    'TypeScript',
+    'Tailwind CSS',
+    'Node.js',
+    'Express.js',
+    'MongoDB',
+    'REST API',
+  ],
+  color: '#8b5cf6',
+  mark: 'SS',
+  image: '/studiospace.png',
+  repoUrl: 'https://github.com/nazifa-buildscodes/StudioSpace',
+  liveUrl: 'https://studio-space-gamma.vercel.app/',
+  details:
+    'Developed a full-stack studio booking platform with role-based authentication for Creators, Hosts, and Admins. Implemented studio discovery, studio management, booking workflows, wishlists, reviews, messaging, PDF invoice generation, and dedicated dashboards for different user roles.',
+  challenges: [
+    'Implementing role-based authentication and authorization for Creator, Host, and Admin users.',
+    'Managing complex booking workflows, including booking requests, approvals, rejections, and cancellations.',
+    'Integrating frontend components with backend REST APIs and MongoDB.',
+    'Debugging errors and maintaining consistent data across different dashboards and user roles.',
+    'Building a responsive and user-friendly interface with light and dark theme support.',
+  ],
+  improvements: [
+    'Integrate real-time notifications for booking updates and messages.',
+    'Add an advanced studio search system with location-based filtering.',
+    'Implement an online payment gateway for secure booking payments.',
+    'Improve messaging with real-time chat functionality.',
+    'Add analytics and more detailed revenue reports for Hosts.',
+  ],
+},
+
+  {
     name: 'BazarDor',
     kind: 'Next.js · Full stack learning project',
     summary:
@@ -57,6 +120,7 @@ const PROJECTS = [
     'Expand testing and strengthen authentication flows.',
   ],
   },
+
   {
     name: 'Dev Stack Builder',
     kind: 'React · Interactive UI',
@@ -81,29 +145,7 @@ const PROJECTS = [
     'Improve accessibility and add more interaction feedback.',
   ],
   },
-  {
-    name: 'DevConf 2026',
-    kind: 'Frontend · Design implementation',
-    summary:
-      'A conference landing page based on a Figma reference, including speakers, pricing and hackathon sections.',
-    stack: ['HTML', 'CSS', 'Responsive UI'],
-    color: '#a78bfa',
-    mark: 'DC',
-    image: '/devconf.png',
-    repoUrl: 'https://github.com/Ahona-001/nazifa_b14_ph_as1',
-    liveUrl: 'https://ahona-001.github.io/nazifa_b14_ph_as1/',
-    details: 'Implemented a conference landing page based on a Figma design, focusing on layout accuracy, typography, spacing, and responsive sections.',
-  challenges: [
-    'Translating the Figma reference into a structured webpage.',
-    'Matching spacing, typography, and section layouts to the design.',
-    'Making the page adapt to different screen sizes.',
-  ],
-  improvements: [
-    'Improve responsive layouts for smaller mobile screens.',
-    'Add subtle animations and interactions where appropriate.',
-    'Improve accessibility and optimize image loading.',
-  ],
-  },
+  
   {
     name: 'FitLog',
     kind: 'Fitness · Gym & Exercise',
