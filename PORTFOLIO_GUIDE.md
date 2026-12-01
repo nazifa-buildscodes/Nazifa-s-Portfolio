@@ -32,7 +32,7 @@ The sections are grouped for simpler navigation; individual content components h
 Use the Light/Dark toggle in the navbar. The selected theme is applied with `data-theme` on the document root and remembered in localStorage. If storage is unavailable, the page still uses in-memory state.
 
 ## CV
-Put the real CV PDF at `public/cv-nazifa.pdf`. Existing download links use that path.
+Put the real CV PDF at `public/FullStackDev-Nazifa.pdf`. Existing download links use that path.
 
 ## Projects
 Project descriptions are based on known learning/work records. The decorative previews are illustrative UI—not screenshots of deployed projects. Before publishing, replace them with real screenshots and add verified GitHub/live URLs. Do not add fake links.
@@ -73,4 +73,4 @@ The latest stylesheet overrides tighten section spacing, reduce heading sizes an
 - Experience & training includes Dot BD Solutions Ltd., Sohojx, ISDB-BISEW, and Programming Hero. Employment and training are labeled separately.
 - The About section uses a `developer.ts` visual instead of repeating education and course details.
 - Database Thinking (SQL/MySQL) and Under the Hood remain visible under the Developer Lab navigation item.
-- Project records support `repoUrl` and `liveUrl` fields in the `PROJECTS` array near the top of `src/App.jsx`. Replace empty strings with verified URLs, e.g. `repoUrl: 'https://github.com/your-user/your-repo'`. The corresponding links appear automatically only when a URL is present.
+- Project records support `repoUrl` and `liveUrl` fields in the `PROJECTS` array near the top of `src/App.jsx`. Replace empty strings with verified URLs, e.g. `repoUrl: 'https://github.com/nazifa-buildscodes/Nazifa-s-Portfolio'`. The corresponding links appear automatically only when a URL is present.
